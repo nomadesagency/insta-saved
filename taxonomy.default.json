@@ -1,0 +1,20 @@
+{
+  "_doc": "Each post gets 1 main category (required) + at most max_secondary secondary tags. Values are picked verbatim from this list; a value outside it stops the spreadsheet build.",
+  "max_secondary": 2,
+  "fallback": "Other",
+  "categories": [
+    "Content Strategy & Planning",
+    "Hooks, Covers & Copywriting",
+    "Reels & Video Production",
+    "Carousels & Visual Design",
+    "Brand & Positioning",
+    "Sales, Offers & Client Acquisition",
+    "AI & Automation",
+    "Tools & Productivity",
+    "Growth, Algorithm & Analytics",
+    "Entrepreneurship & Business Models",
+    "Personal Growth & Mindset",
+    "Industry Inspiration",
+    "Other"
+  ]
+}
